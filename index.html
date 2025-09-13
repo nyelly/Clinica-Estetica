@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica de Estética Nyellyson</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>Nyellyson</h1>
+            </div>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Início</a>
+                <a href="#about" class="nav-link">Sobre</a>
+                <a href="#services" class="nav-link">Serviços</a>
+                <a href="#gallery" class="nav-link">Galeria</a>
+                <a href="#contact" class="nav-link">Contato</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="https://wa.me/5511999999999" target="_blank" class="btn-whatsapp">
+                    <i data-lucide="phone"></i>
+                    <span>WhatsApp</span>
+                </a>
+                <button class="menu-toggle" id="menuToggle">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Clínica de Estética Nyellyson</h1>
+                <p class="hero-subtitle">
+                    Realce sua beleza natural com nossos tratamentos especializados. 
+                    Cuidado profissional e resultados excepcionais em um ambiente acolhedor e moderno.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn-primary">
+                        <i data-lucide="calendar"></i>
+                        Agendar Consulta
+                    </a>
+                    <a href="#services" class="btn-secondary">Conhecer Serviços</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <i data-lucide="star" class="star-icon"></i>
+                        <span>5.0 estrelas</span>
+                    </div>
+                    <div class="stat">+500 clientes satisfeitas</div>
+                    <div class="stat">3 anos de experiência</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Sobre Nossa Clínica</h2>
+                <p>A Clínica de Estética Nyelly nasceu do sonho de proporcionar bem-estar e autoestima através de tratamentos estéticos de alta qualidade. Com uma abordagem personalizada e cuidadosa, nossa missão é realçar a beleza natural de cada cliente.</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Nossa História</h3>
+                    <p>Fundada em 2021 pela esteticista Nyelly Santos, nossa clínica se especializou em tratamentos faciais e corporais que combinam técnicas tradicionais com as mais modernas tecnologias do mercado estético.</p>
+                    <p>Acreditamos que cada pessoa é única, por isso desenvolvemos protocolos personalizados que respeitam as características individuais de cada cliente, garantindo resultados naturais e duradouros.</p>
+                    
+                    <div class="values">
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <i data-lucide="heart"></i>
+                            </div>
+                            <h4>Cuidado</h4>
+                            <p>Personalizado</p>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <i data-lucide="award"></i>
+                            </div>
+                            <h4>Qualidade</h4>
+                            <p>Certificada</p>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <i data-lucide="users"></i>
+                            </div>
+                            <h4>Confiança</h4>
+                            <p>+500 Clientes</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-profile">
+                    <div class="profile-card">
+                        <div class="profile-avatar">N</div>
+                        <h4>Nyelly Santos</h4>
+                        <p class="profile-title">Esteticista Especializada</p>
+                        <p class="profile-quote">"Minha paixão é ver o sorriso de satisfação de cada cliente ao descobrir sua beleza natural realçada."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nossos Serviços</h2>
+                <p>Oferecemos uma gama completa de tratamentos estéticos para cuidar da sua beleza e bem-estar com a excelência que você merece.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">
+                        <i data-lucide="sparkles"></i>
+                    </div>
+                    <h3>Limpeza de Pele</h3>
+                    <p>Tratamento completo para remover impurezas, renovar a pele e proporcionar um aspecto saudável e radiante.</p>
+                    <div class="service-details">
+                        <span class="price">A partir de R$ 80</span>
+                        <span class="duration">60 min</span>
+                    </div>
+                    <button class="btn-secondary">Agendar Serviço</button>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i data-lucide="hand"></i>
+                    </div>
+                    <h3>Massagem Relaxante</h3>
+                    <p>Técnicas especializadas para alívio do estresse, tensões musculares e promoção do bem-estar geral.</p>
+                    <div class="service-details">
+                        <span class="price">A partir de R$ 120</span>
+                        <span class="duration">90 min</span>
+                    </div>
+                    <button class="btn-secondary">Agendar Serviço</button>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i data-lucide="eye"></i>
+                    </div>
+                    <h3>Design de Sobrancelhas</h3>
+                    <p>Modelagem personalizada que realça o olhar e harmoniza com o formato do seu rosto.</p>
+                    <div class="service-details">
+                        <span class="price">A partir de R$ 35</span>
+                        <span class="duration">30 min</span>
+                    </div>
+                    <button class="btn-secondary">Agendar Serviço</button>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i data-lucide="zap"></i>
+                    </div>
+                    <h3>Depilação</h3>
+                    <p>Remoção de pelos com técnicas modernas e produtos de qualidade para sua comodidade e segurança.</p>
+                    <div class="service-details">
+                        <span class="price">A partir de R$ 25</span>
+                        <span class="duration">30-90 min</span>
+                    </div>
+                    <button class="btn-secondary">Agendar Serviço</button>
+                </div>
+            </div>
+            
+            <div class="services-cta">
+                <p>Quer conhecer mais sobre nossos tratamentos? Entre em contato conosco!</p>
+                <a href="#contact" class="btn-primary">Falar com Especialista</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nossa Galeria</h2>
+                <p>Conheça nosso trabalho através de alguns dos nossos resultados e o ambiente acolhedor da nossa clínica, onde cada detalhe foi pensado para seu bem-estar.</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="zoom-in">
+                    <img src="./Imagens/imagem-1.avif" alt="Limpeza de Pele">
+                    <div class="gallery-overlay">
+                        <h4>Limpeza de Pele</h4>
+                        <p>Resultado de tratamento profundo</p>
+                        <button class="gallery-btn">
+                            <i data-lucide="external-link"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="./Imagens/imagem-2.avif" alt="Design de Sobrancelhas">
+                    <div class="gallery-overlay">
+                        <h4>Design de Sobrancelhas</h4>
+                        <p>Modelagem que realça o olhar</p>
+                        <button class="gallery-btn">
+                            <i data-lucide="external-link"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="./Imagens/imagem-3.avif" alt="Ambiente da Clínica">
+                    <div class="gallery-overlay">
+                        <h4>Ambiente da Clínica</h4>
+                        <p>Espaço moderno e acolhedor</p>
+                        <button class="gallery-btn">
+                            <i data-lucide="external-link"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="./Imagens/imagem-4.avif" alt="Tratamento Facial">
+                    <div class="gallery-overlay">
+                        <h4>Tratamento Facial</h4>
+                        <p>Cuidados especializados</p>
+                        <button class="gallery-btn">
+                            <i data-lucide="external-link"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="./Imagens/imagem-5.webp" alt="Massagem">
+                    <div class="gallery-overlay">
+                        <h4>Massagem Relaxante</h4>
+                        <p>Momento de bem-estar</p>
+                        <button class="gallery-btn">
+                            <i data-lucide="external-link"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="500">
+                    <img src="./Imagens/imagem-6.avif" alt="Produtos">
+                    <div class="gallery-overlay">
+                        <h4>Produtos Utilizados</h4>
+                        <p>Alta qualidade e procedência</p>
+                        <button class="gallery-btn">
+                            <i data-lucide="external-link"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="gallery-social">
+                <p>Acompanhe nosso trabalho nas redes sociais e veja mais resultados!</p>
+                <div class="social-buttons">
+                    <a href="#" class="btn-secondary">Seguir no Instagram</a>
+                    <a href="#" class="btn-secondary">Curtir no Facebook</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Entre em Contato</h2>
+                <p>Estamos prontas para cuidar de você! Agende sua consulta ou tire suas dúvidas. Respondemos rapidamente e com todo carinho.</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Informações de Contato</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i data-lucide="phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Telefone</h4>
+                            <p>(11) 99999-9999</p>
+                            <span>WhatsApp disponível</span>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i data-lucide="mail"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>E-mail</h4>
+                            <p>contato@clinicanyelly.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Endereço</h4>
+                            <p>Rua Exemplo, 123<br>Centro - São Paulo/SP<br>CEP: 01234-567</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i data-lucide="clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Horário de Funcionamento</h4>
+                            <p>Segunda à Sexta: 9h às 18h<br>Sábado: 9h às 16h<br><span>Domingo: Fechado</span></p>
+                        </div>
+                    </div>
+                    
+                    <a href="https://wa.me/5511999999999?text=Olá! Gostaria de agendar um horário na Clínica Nyelly." target="_blank" class="btn-whatsapp-large">
+                        <i data-lucide="message-circle"></i>
+                        Chamar no WhatsApp
+                    </a>
+                </div>
+                
+                <div class="contact-form">
+                    <div class="form-container">
+                        <h3>Envie sua Mensagem</h3>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Nome *</label>
+                                <input type="text" id="name" name="name" required placeholder="Seu nome completo">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Telefone *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="(11) 99999-9999">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">E-mail</label>
+                                <input type="email" id="email" name="email" placeholder="seu@email.com">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="service">Serviço de Interesse</label>
+                                <select id="service" name="service">
+                                    <option value="">Selecione um serviço</option>
+                                    <option value="limpeza">Limpeza de Pele</option>
+                                    <option value="massagem">Massagem Relaxante</option>
+                                    <option value="sobrancelhas">Design de Sobrancelhas</option>
+                                    <option value="depilacao">Depilação</option>
+                                    <option value="outro">Outro serviço</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Mensagem *</label>
+                                <textarea id="message" name="message" required rows="4" placeholder="Conte-nos como podemos ajudá-la..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn-primary">
+                                <i data-lucide="send"></i>
+                                Enviar Mensagem
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Clínica de Estética Nyelly</h3>
+                    <p>Cuidando da sua beleza natural com carinho e profissionalismo. Venha conhecer nossos tratamentos especializados.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">
+                            <i data-lucide="instagram"></i>
+                        </a>
+                        <a href="#" aria-label="Facebook">
+                            <i data-lucide="facebook"></i>
+                        </a>
+                        <a href="#" aria-label="WhatsApp">
+                            <i data-lucide="message-circle"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <div class="footer-contact">
+                        <p><i data-lucide="phone"></i> (11) 99999-9999</p>
+                        <p><i data-lucide="mail"></i> contato@clinicanyelly.com</p>
+                        <p><i data-lucide="map-pin"></i> Rua das Flores, 123<br>Centro - São Paulo/SP</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Horários</h4>
+                    <div class="footer-hours">
+                        <p><strong>Segunda à Sexta</strong><br>9h às 18h</p>
+                        <p><strong>Sábado</strong><br>9h às 16h</p>
+                        <p><strong>Domingo</strong><br>Fechado</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Serviços</h4>
+                    <ul class="footer-services">
+                        <li><a href="#services">Limpeza de Pele</a></li>
+                        <li><a href="#services">Massagem Relaxante</a></li>
+                        <li><a href="#services">Design de Sobrancelhas</a></li>
+                        <li><a href="#services">Depilação</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Clínica de Estética Nyelly. Todos os direitos reservados.</p>
+                <div class="footer-links">
+                    <a href="#">Política de Privacidade</a>
+                    <a href="#">Termos de Uso</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="toast" class="toast">
+        <i data-lucide="check-circle"></i>
+        <span>Mensagem enviada com sucesso!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
